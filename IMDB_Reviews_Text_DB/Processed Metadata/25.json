@@ -1,0 +1,18 @@
+{
+    "text_id": "25",
+    "file_name": "25_positive.txt",
+    "sentiment": "positive",
+    "word_count": 75,
+    "text_length_characters": 512,
+    "description": "This text expresses a positive sentiment and includes words showing satisfaction or approval.",
+    "preprocessing_steps": [
+        "lowercasing",
+        "remove punctuation",
+        "tokenization",
+        "remove stopwords"
+    ],
+    "vectorisation_methods": [
+        "Bag of Words",
+        "TF-IDF"
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "image_id": "Tacos_032",
+    "dish_name": "Tacos",
+    "category": "tacos",
+    "file_name": "Tacos_032.jpg",
+    "keywords": [
+        "tacos",
+        "food",
+        "meal",
+        "cuisine",
+        "dish",
+        "restaurant",
+        "tortilla",
+        "meat",
+        "salsa",
+        "cheese"
+    ],
+    "description": "This is an image of tacos, which are folded tortillas filled with meat, vegetables, and sauces. The mixture of bright colours such as green lettuce, red tomatoes, and brown meat creates strong visual variation. The curved folded shape and layered textures help CBIR systems identify and compare images effectively.",
+    "nutritional_data": {
+        "calories": 350,
+        "total_fat_g": 16,
+        "saturated_fat_g": 7,
+        "sodium_mg": 550,
+        "total_carbs_g": 30,
+        "protein_g": 22,
+        "food_type": "Main Dish/Snack",
+        "primary_ingredients": [
+            "Tortilla",
+            "Meat",
+            "Salsa",
+            "Cheese"
+        ],
+        "allergens": [
+            "Dairy",
+            "Wheat"
+        ],
+        "is_vegetarian": false
+    },
+    "allergens": [
+        "Dairy",
+        "Wheat"
+    ],
+    "data_source": {
+        "website": "Foodiesfeed",
+        "url": "https://www.foodiesfeed.com/free-food-photos/",
+        "license": "Foodiesfeed Free License \u2013 Free to (Creative Commons Zero (CC0) License). selling unaltered copies of a photo or use it to promote a product or service without modifying it first, redistribute or sell the photos on other stock photo or wallpaper platforms, implying people or brands in the photo endorse your product or service are not permitted"
+    }
+}

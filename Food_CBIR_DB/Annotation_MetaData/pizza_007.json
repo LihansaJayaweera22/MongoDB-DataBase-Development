@@ -1,0 +1,52 @@
+{
+    "image_id": "pizza_007",
+    "dish_name": "pizza",
+    "category": "pizza",
+    "file_name": "pizza_007.jpg",
+    "keywords": [
+        "pizza",
+        "food",
+        "meal",
+        "cuisine",
+        "dish",
+        "restaurant",
+        "dough",
+        "cheese",
+        "sauce",
+        "pepperoni"
+    ],
+    "description": "This is an image of pizza, a baked dish with a round crust, melted cheese, and toppings. The image shows strong colour contrasts such as yellow cheese, red tomato sauce, green leaves and brown crust. The circular shape, topping distribution, and surface textures provide clear visual features that support CBIR similarity matching.",
+    "nutritional_data": {
+        "calories": 300,
+        "total_fat_g": 12,
+        "saturated_fat_g": 6,
+        "sodium_mg": 650,
+        "total_carbs_g": 35,
+        "protein_g": 14,
+        "food_type": "Main Dish/Snack",
+        "primary_ingredients": [
+            "Dough",
+            "Cheese",
+            "Sauce",
+            "Pepperoni"
+        ],
+        "allergens": [
+            "Gluten",
+            "Wheat",
+            "Dairy",
+            "Soy"
+        ],
+        "is_vegetarian": false
+    },
+    "allergens": [
+        "Gluten",
+        "Wheat",
+        "Dairy",
+        "Soy"
+    ],
+    "data_source": {
+        "website": "Pixabay",
+        "url": "https://pixabay.com/",
+        "license": "Pixabay License - Use content for free without attribution, modify or adapt content into new work. selling, distributing, using Content in any immoral or illegal way, especially Content which features recognisable people, using Content in a misleading or deceptive way, using any of the Content as part of a trade-mark, design-mark, trade-name, business name or service mark are not allowed."
+    }
+}

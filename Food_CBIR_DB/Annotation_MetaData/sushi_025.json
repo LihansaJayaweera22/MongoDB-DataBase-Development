@@ -1,0 +1,50 @@
+{
+    "image_id": "sushi_025",
+    "dish_name": "sushi",
+    "category": "sushi",
+    "file_name": "sushi_025.jpg",
+    "keywords": [
+        "sushi",
+        "food",
+        "meal",
+        "cuisine",
+        "dish",
+        "restaurant",
+        "rice",
+        "seaweed",
+        "fish/shellfish"
+    ],
+    "description": "This is an image of sushi, a neatly arranged food made with rice, seaweed, and fish. The image has clean lines, smooth textures, and bright colours such as white rice, pink fish, and dark seaweed. The geometric presentation and high contrast make the image visually distinctive for CBIR-based similarity retrieval.",
+    "nutritional_data": {
+        "calories": 250,
+        "total_fat_g": 4,
+        "saturated_fat_g": 1,
+        "sodium_mg": 400,
+        "total_carbs_g": 45,
+        "protein_g": 10,
+        "food_type": "Main Dish/Appetizer",
+        "primary_ingredients": [
+            "Rice",
+            "Seaweed",
+            "Fish/Shellfish"
+        ],
+        "allergens": [
+            "Fish",
+            "Shellfish",
+            "Soy",
+            "Wheat"
+        ],
+        "is_vegetarian": false
+    },
+    "allergens": [
+        "Fish",
+        "Shellfish",
+        "Soy",
+        "Wheat"
+    ],
+    "data_source": {
+        "website": "Unsplash",
+        "url": "https://unsplash.com/",
+        "license": "Unsplash License - All images can be downloaded and used for commercial and non-commercial purposes for free. Images cannot be sold without significant modification. Compiling images from Unsplash to replicate a similar or competing service is not permitted."
+    }
+}

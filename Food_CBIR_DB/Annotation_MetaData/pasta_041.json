@@ -1,0 +1,50 @@
+{
+    "image_id": "pasta_041",
+    "dish_name": "pasta",
+    "category": "pasta",
+    "file_name": "pasta_041.jpg",
+    "keywords": [
+        "pasta",
+        "food",
+        "meal",
+        "cuisine",
+        "dish",
+        "restaurant",
+        "pasta",
+        "tomato",
+        "oil",
+        "cheese"
+    ],
+    "description": "This is an image of pasta, which may include noodles, spaghetti, or other shapes covered with sauce. This image shows warm colours like yellow, orange, and red and has rich textures along the noodles and toppings. These repeated patterns and colour features make the image useful for CBIR matching.",
+    "nutritional_data": {
+        "calories": 400,
+        "total_fat_g": 10,
+        "saturated_fat_g": 2,
+        "sodium_mg": 450,
+        "total_carbs_g": 65,
+        "protein_g": 15,
+        "food_type": "Main Dish",
+        "primary_ingredients": [
+            "Pasta",
+            "Tomato",
+            "Oil",
+            "Cheese"
+        ],
+        "allergens": [
+            "Gluten",
+            "Wheat",
+            "Dairy"
+        ],
+        "is_vegetarian": true
+    },
+    "allergens": [
+        "Gluten",
+        "Wheat",
+        "Dairy"
+    ],
+    "data_source": {
+        "website": "Pexels",
+        "url": "https://www.pexels.com/",
+        "license": "Pexels Free License - All photos and videos on Pexels can be downloaded and used for free without attribution. selling unaltered copies of a photo or video, print on a physical product without modifying it first, implying endorsement of the product by people or brands on the imagery, redistribute or sell the photos and videos, using the photos or videos as part of trade-mark, design-mark, trade-name, business name or service mark are not allowed."
+    }
+}

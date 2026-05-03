@@ -1,0 +1,20 @@
+{
+    "mean_red": 162.670256,
+    "mean_green": 117.814644,
+    "mean_blue": 74.871928,
+    "norm_rgb": 122510.51467935313,
+    "edge_count": 30468,
+    "texture_contrast": 106.73355110220439,
+    "shape_area": 213.5,
+    "shape_perimeter": 259.3208476305008,
+    "shape_centroid": {
+        "x": 213,
+        "y": 62
+    },
+    "bounding_box": {
+        "x": 199,
+        "y": 37,
+        "width": 23,
+        "height": 55
+    }
+}

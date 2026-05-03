@@ -1,0 +1,18 @@
+{
+    "text_id": "38",
+    "file_name": "38_negative.txt",
+    "sentiment": "negative",
+    "word_count": 285,
+    "text_length_characters": 1947,
+    "description": "This text expresses a negative sentiment and includes words showing dissatisfaction or criticism.",
+    "preprocessing_steps": [
+        "lowercasing",
+        "remove punctuation",
+        "tokenization",
+        "remove stopwords"
+    ],
+    "vectorisation_methods": [
+        "Bag of Words",
+        "TF-IDF"
+    ]
+}

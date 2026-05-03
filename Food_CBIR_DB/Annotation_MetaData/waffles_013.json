@@ -1,0 +1,52 @@
+{
+    "image_id": "waffles_013",
+    "dish_name": "waffles",
+    "category": "waffles",
+    "file_name": "waffles_013.jpg",
+    "keywords": [
+        "waffles",
+        "food",
+        "meal",
+        "cuisine",
+        "dish",
+        "restaurant",
+        "flour",
+        "egg",
+        "milk",
+        "sugar"
+    ],
+    "description": "This is an image of waffles, a food with a square or round grid pattern and a golden brown colour. The structured waffle texture and any added toppings create strong visual cues. The regular geometric shape and textured surface support accurate CBIR similarity comparison.",
+    "nutritional_data": {
+        "calories": 450,
+        "total_fat_g": 18,
+        "saturated_fat_g": 8,
+        "sodium_mg": 450,
+        "total_carbs_g": 60,
+        "protein_g": 10,
+        "food_type": "Dessert/Breakfast",
+        "primary_ingredients": [
+            "Flour",
+            "Egg",
+            "Milk",
+            "Sugar"
+        ],
+        "allergens": [
+            "Gluten",
+            "Wheat",
+            "Dairy",
+            "Egg"
+        ],
+        "is_vegetarian": true
+    },
+    "allergens": [
+        "Gluten",
+        "Wheat",
+        "Dairy",
+        "Egg"
+    ],
+    "data_source": {
+        "website": "Freepik",
+        "url": "https://www.freepik.com/",
+        "license": "Freepik Merchandise License - free to use non-AI files. Using assets as part of a logo or brand identity, Registering the asset as a trademark are not allowed. "
+    }
+}
